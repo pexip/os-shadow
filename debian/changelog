@@ -1,3 +1,10 @@
+shadow (1:4.17.4-2+deb13u1) trixie-security; urgency=medium
+
+  * Fix security issue in newuidmap/newgidmap.
+    Support for newuidmap/newgidmap pid:<fd> was removed.
+
+ -- Chris Hofstaedtler <zeha@debian.org>  Tue, 17 Nov 2026 11:10:39 +0100
+
 shadow (1:4.17.4-2) unstable; urgency=medium
 
   * Allow LOGIN_ENV_SAFELIST (from util-linux) in /etc/login.defs.
